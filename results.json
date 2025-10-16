@@ -1,0 +1,192 @@
+[
+  {
+    "timestamp": "16-10-2025, 19:47:06",
+    "flights": [
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "EI8546",
+        "retAirline": "EI",
+        "total": 1553.42,
+        "timestamp": "16-10-2025, 19:47:06"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "FI696",
+        "retAirline": "FI",
+        "total": 1864.92,
+        "timestamp": "16-10-2025, 19:47:06"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "FI696",
+        "retAirline": "FI",
+        "total": 1864.92,
+        "timestamp": "16-10-2025, 19:47:06"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC314",
+        "retAirline": "AC",
+        "total": 2094.4,
+        "timestamp": "16-10-2025, 19:47:06"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC314",
+        "retAirline": "AC",
+        "total": 2094.4,
+        "timestamp": "16-10-2025, 19:47:06"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC104",
+        "retAirline": "AC",
+        "total": 2105.52,
+        "timestamp": "16-10-2025, 19:47:06"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC102",
+        "retAirline": "AC",
+        "total": 2105.52,
+        "timestamp": "16-10-2025, 19:47:06"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC126",
+        "retAirline": "AC",
+        "total": 2105.52,
+        "timestamp": "16-10-2025, 19:47:06"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC122",
+        "retAirline": "AC",
+        "total": 2105.52,
+        "timestamp": "16-10-2025, 19:47:06"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5101",
+        "outAirline": "WS",
+        "retFlight": "EI8546",
+        "retAirline": "EI",
+        "total": 2153.52,
+        "timestamp": "16-10-2025, 19:47:06"
+      }
+    ]
+  },
+  {
+    "timestamp": "16-10-2025, 19:48:44",
+    "flights": [
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "EI8546",
+        "retAirline": "EI",
+        "total": 1553.42,
+        "timestamp": "16-10-2025, 19:48:44"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "FI696",
+        "retAirline": "FI",
+        "total": 1864.92,
+        "timestamp": "16-10-2025, 19:48:44"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "FI696",
+        "retAirline": "FI",
+        "total": 1864.92,
+        "timestamp": "16-10-2025, 19:48:44"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC314",
+        "retAirline": "AC",
+        "total": 2094.4,
+        "timestamp": "16-10-2025, 19:48:44"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC314",
+        "retAirline": "AC",
+        "total": 2094.4,
+        "timestamp": "16-10-2025, 19:48:44"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC104",
+        "retAirline": "AC",
+        "total": 2105.52,
+        "timestamp": "16-10-2025, 19:48:44"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC102",
+        "retAirline": "AC",
+        "total": 2105.52,
+        "timestamp": "16-10-2025, 19:48:44"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC126",
+        "retAirline": "AC",
+        "total": 2105.52,
+        "timestamp": "16-10-2025, 19:48:44"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5203",
+        "outAirline": "WS",
+        "retFlight": "AC122",
+        "retAirline": "AC",
+        "total": 2105.52,
+        "timestamp": "16-10-2025, 19:48:44"
+      },
+      {
+        "origin": "AMS",
+        "outFlight": "WS5101",
+        "outAirline": "WS",
+        "retFlight": "EI8546",
+        "retAirline": "EI",
+        "total": 2153.52,
+        "timestamp": "16-10-2025, 19:48:44"
+      }
+    ]
+  }
+]
